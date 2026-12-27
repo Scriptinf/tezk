@@ -18,9 +18,11 @@ body.go h1{font-size:clamp(44px,13vw,110px)}
 button{font:inherit;font-size:20px;padding:10px 24px;cursor:pointer}
 body{display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--bg);color:var(--fg);font-family:Arial,sans-serif}
 h1{font-size:clamp(28px,7vw,56px);font-weight:400;margin:0;padding:16px;text-align:center}
+small{position:fixed;top:0;left:0;right:0;text-align:center;font-size:13px;padding:calc(env(safe-area-inset-top,0px) + 8px) 8px 8px}
 </style>
 </head>
 <body>
+<small dir="rtl">حقوق ادم</small>
 <h1>tezkm 7amra</h1>
 <button type="button" dir="rtl">اضغط هنا يا تيز</button>
 <p id="joke" dir="rtl" aria-live="polite"></p>
