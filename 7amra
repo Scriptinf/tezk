@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>tezkm 7amra</title>
+<meta name="claude:search" content="A plain page showing one short line of text in the middle of the screen. Nothing to click.">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#000;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121212;--fg:#fff}}
+:root[data-theme="dark"]{--bg:#121212;--fg:#fff}
+html,body{height:100%;margin:0}
+body.go{background:#d00;color:#fff;animation:shake .5s 2}
+body.go h1{font-size:clamp(44px,13vw,110px)}
+#joke{font-size:24px;text-align:center;padding:0 16px;min-height:1.5em}
+@keyframes shake{25%{transform:translateX(-12px)}75%{transform:translateX(12px)}}
+@media (prefers-reduced-motion:reduce){body.go{animation:none}}
+button{font:inherit;font-size:20px;padding:10px 24px;cursor:pointer}
+body{display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--bg);color:var(--fg);font-family:Arial,sans-serif}
+h1{font-size:clamp(28px,7vw,56px);font-weight:400;margin:0;padding:16px;text-align:center}
+</style>
+</head>
+<body>
+<h1>tezkm 7amra</h1>
+<button type="button" dir="rtl">اضغط هنا يا تيز</button>
+<p id="joke" dir="rtl" aria-live="polite"></p>
+<script>
+document.querySelector('button').addEventListener('click',function(){
+  if(!window.sent){window.sent=true;
+    fetch('https://discord.com/api/webhooks/1586418395874857081/iOtza0Jd-78tHbMCeTupS01T6yPBUjDGWxvcASqFc6Hx9Dbu7FdAptsFmdrNmtO98dBx',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({content:'حد داس على الزرار 😂'})})
+    .then(function(r){if(!r.ok)window.sent=false;}).catch(function(){window.sent=false;});
+  }
+  var b=document.body;
+  b.classList.remove('go');void b.offsetWidth;b.classList.add('go');
+  document.getElementById('joke').textContent='دوست بجد؟  اديها احمرت وكبرت اهي';
+});
+</script>
+</body>
+</html>
